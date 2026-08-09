@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+.venv/
+venv/
+env/
+*.ipynb_checkpoints/
+
+# Machine Learning model files (large binaries)
+*.pk1
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# Data files
+*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+_verify.txt
