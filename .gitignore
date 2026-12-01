@@ -1,14 +1,19 @@
-# Python
+# Python cache and compiled files
 __pycache__/
 *.py[cod]
 *.so
+
+# Virtual environments and secrets
 .env
 .venv/
 venv/
 env/
-*.ipynb_checkpoints/
+.streamlit/secrets.toml
 
-# Machine Learning model files (large binaries)
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Machine learning artifacts
 *.pk1
 *.pkl
 *.joblib
@@ -16,14 +21,29 @@ env/
 *.pt
 *.onnx
 
-# Data files
+# Include the verified trained pipeline
+!/models/verified_pipeline.pk1
+
+# Datasets and CSV files
 *.csv
 
-# IDE / OS
+# Include required project data and reports
+!/kidney_ucicsv.csv
+!/reports/model_comparison.csv
+
+# Temporary development files
+inspect_pipeline.py
+verify_classes.py
+test_dir/
+_verify.txt
+
+# IDE and operating system files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Temporary files
-_verify.txt
+# Legacy experiments
+/feature_base.ipynb
+/kidney_case.ipynb
+/kidney.py
+/reports/metrics.json

@@ -1,0 +1,94 @@
+{
+  "best_model": "Logistic Regression",
+  "dataset_records": 400,
+  "training_records": 320,
+  "testing_records": 80,
+  "model_configurations": 8,
+  "random_state": 42,
+  "cv_folds": 5,
+  "class_mapping": {
+    "0": "ckd",
+    "1": "notckd"
+  },
+  "confusion_matrix_labels": [
+    "ckd",
+    "notckd"
+  ],
+  "feature_names": [
+    "age",
+    "bp",
+    "sg",
+    "al",
+    "su",
+    "rbc",
+    "pc",
+    "pcc",
+    "ba",
+    "bgr",
+    "bu",
+    "sc",
+    "sod",
+    "pot",
+    "hemo",
+    "pcv",
+    "wbcc",
+    "rbcc",
+    "htn",
+    "dm",
+    "cad",
+    "appet",
+    "pe",
+    "ane"
+  ],
+  "cv_balanced_accuracy_mean": 0.9933333333333334,
+  "cv_balanced_accuracy_std": 0.008579691784155803,
+  "cv_macro_f1_mean": 0.9933311334129566,
+  "cv_roc_auc_mean": 1.0,
+  "cv_roc_auc_std": 0.0,
+  "evaluation_limitation": "The test partition was previously examined during project development. No independent external validation has been performed.",
+  "test_accuracy": 1.0,
+  "test_balanced_accuracy": 1.0,
+  "test_macro_f1": 1.0,
+  "test_roc_auc": 1.0,
+  "test_per_class_recall": {
+    "ckd": 1.0,
+    "notckd": 1.0
+  },
+  "test_confusion_matrix": [
+    [
+      50,
+      0
+    ],
+    [
+      0,
+      30
+    ]
+  ],
+  "classification_report": {
+    "ckd": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 50.0
+    },
+    "notckd": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 30.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 80.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 80.0
+    }
+  }
+}
