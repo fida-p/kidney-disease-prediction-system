@@ -1,6 +1,12 @@
 
 # Chronic Kidney Disease Classification System
 
+## Live Demo
+
+[![Streamlit App](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://kidney-disease-prediction-system-fidap.streamlit.app/)
+
+[Launch Application](https://kidney-disease-prediction-system-fidap.streamlit.app/)
+
 An end-to-end machine learning research application for
 chronic kidney disease (CKD) classification using clinical
 and laboratory features from the UCI CKD dataset.
@@ -152,6 +158,7 @@ The Streamlit application provides three main sections.
 - Model-estimated probability
 - Input validation
 - Reset functionality
+![Kidney Assessment](screenshots/assessment.png)
 
 ### Model Performance
 
@@ -161,12 +168,22 @@ The Streamlit application provides three main sections.
 - Per-class recall
 - Model comparison
 
+![Model Performance](screenshots/performance.png)
+
 ### About
 
 - Dataset information
 - Project methodology
 - Technology stack
 - Evaluation limitations
+
+### Prediction Results
+
+![Prediction Results](screenshots/prediction.png)
+
+### Models Comparison
+
+![Model Comparison](screenshots/comparison.png)
 
 ## Project Structure
 
